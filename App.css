@@ -1,0 +1,123 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.movie-details {
+  max-width: 960px;
+  margin: 2.5rem auto;
+  padding: 1rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  position: relative; 
+  z-index: 1;
+}
+
+.movie-poster {
+  width: 180px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+  display: block;
+}
+
+.movie-info {
+  flex: 1 1 0;
+}
+
+.movie-title {
+  font-size: 2rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.movie-overview {
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.movie-meta p { margin: 0.25rem 0; }
+
+@media (max-width: 640px) {
+  .movie-details { flex-direction: column; align-items: center; }
+  .movie-poster { width: 220px; }
+  .movie-info { text-align: left; }
+}
+
+/* Card placeholder for movies without poster images */
+.card-no-poster {
+  width: 100%;
+  height: 270px; /* match typical poster/card height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg,#f3f3f3,#e9e9e9);
+  color: #444;
+  border-bottom-left-radius: 0.25rem;
+  border-bottom-right-radius: 0.25rem;
+  border-top-left-radius: 0.25rem;
+  border-top-right-radius: 0.25rem;
+  text-align: center;
+  padding: 0.5rem;
+}
+.card-no-poster-inner { font-size: 0.9rem; padding: 0 0.5rem; }
+
+/* No-results message shown for empty searches */
+.no-search-results {
+  padding: 1.25rem 1rem;
+  background: #fff3cd; 
+  border: 1px solid #ffeeba;
+  color: #856404;
+  border-radius: 6px;
+  text-align: center;
+  margin: 0.5rem auto;
+  font-size: 1rem;
+}
+
+/* 404 / Not Found styles */
+.not-found {
+  margin: 2.5rem auto;
+  padding: 2rem 1rem;
+  max-width: 720px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+.not-found h2 { margin-bottom: 0.5rem; }
+.not-found p { color: #444; margin: 0.5rem 0; }
